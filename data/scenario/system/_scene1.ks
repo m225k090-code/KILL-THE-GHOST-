@@ -1,0 +1,7 @@
+[preload  storage="./data/bgimage/landscape.png"  ]
+[preload  storage="./data/fgimage/chara/1/Fuko-angry.png"  ]
+[preload  storage="./data/fgimage/chara/1/Fuko-talk.png"  ]
+[preload  storage="./data/fgimage/chara/1/Fuko-normal.png"  ]
+[preload  storage="./data/bgimage/lose.png"  ]
+[preload  storage="./data/bgimage/win.png"  ]
+[return]
